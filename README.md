@@ -8,22 +8,22 @@ Choose any of the Main files and execute the XXXDirectToDiskMain object at the e
 within `target` in specific directories. Open a terminal in these directories and type `sbt test` to validate that the 
 generated code compiles and computes the nth Fibonacci number properly.
 
-* `FibonacciJavaDirectToDiskMain`
-* `FibonacciMainScalaDirectToDiskMain`
-* `FibonacciRecursiveVariableMainScalaDirectToDiskMain`
-* `FibonacciWithLucasJavaDirectToDiskMain`
-* `FibonacciMainWithLucasScalaDirectToDiskMain`
+* `sbt "runMain fibonacci.FibonacciJavaDirectToDiskMain"`
+* `sbt "runMain fibonacci.FibonacciMainScalaDirectToDiskMain"`
+* `sbt "runMain fibonacci.FibonacciRecursiveVariableMainScalaDirectToDiskMain"`
+* `sbt "runMain fibonacci.FibonacciWithLucasJavaDirectToDiskMain"`
+* `sbt "runMain fibonacci.FibonacciMainWithLucasScalaDirectToDiskMain"`
 
 ## equals
 
 Demonstrates how to generate `equals(Object o)` methods in Java and Scala for small OO domains.
 
-* `EqualsJavaDirectToDiskMain`
-* `EqualsScalaDirectToDiskMain`
+* `sbt "runMain equals.EqualsJavaDirectToDiskMain"`
+* `sbt "runMain equals.EqualsScalaDirectToDiskMain"`
 
 ## Hello World
 
 The ubiquitous hello world example, with some small enhancements for arrays and such.
 
-* `HelloWorldJavaDirectToDiskMain`
-* `HelloWorldScalaDirectToDiskMain`
+* `sbt "runMain helloworld.HelloWorldJavaDirectToDiskMain"`
+* `sbt "runMain helloworld.HelloWorldScalaDirectToDiskMain"`
