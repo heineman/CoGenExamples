@@ -21,9 +21,13 @@ Demonstrates how to generate `equals(Object o)` methods in Java and Scala for sm
 * `sbt "runMain equals.EqualsJavaDirectToDiskMain"`
 * `sbt "runMain equals.EqualsScalaDirectToDiskMain"`
 
+The `eql` directory in `target` contains the output. Execute `sbt test` in this directory to validate the generated code.
+
 ## Hello World
 
 The ubiquitous hello world example, with some small enhancements for arrays and such.
 
 * `sbt "runMain helloworld.HelloWorldJavaDirectToDiskMain"`
 * `sbt "runMain helloworld.HelloWorldScalaDirectToDiskMain"`
+
+The `helloworld` directory in `target` contains the output. Execute `sbt test` in this directory to validate the generated code.
