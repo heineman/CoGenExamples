@@ -1,8 +1,8 @@
 scalaVersion := "3.9.0"
 
-lazy val root = rootProject
+lazy val root = (project in file("."))
   .settings(
-    name := "Fibonacci",
+    name := "CoGenExamples",
     libraryDependencies ++= Seq(
       //You can add library dependencies here, for example,
       //"org.scalatest" %% "scalatest" % "3.2.19" % Test,
